@@ -1,0 +1,15 @@
+grpc:
+  server:
+    port: 50051 # Default gRPC server port
+
+flight-search:
+  providers:
+    - name: Amadeus
+      type: primary
+      apiKey: zZ7SNbc0E6ik9KLDRiTMqLWvslCOGaLk
+      apiSecret: Nd1e4M1wrWCjHARJ
+      endpoints:
+        flightSearch: https://api.amadeus.com/v1/flight-search
+        flightDetails: https://api.amadeus.com/v1/flight-details
+    - name: AirIndiaNDC
+      type: placeholder
