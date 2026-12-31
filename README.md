@@ -1,1 +1,3 @@
 # dbook-hub
+
+Add authorization
